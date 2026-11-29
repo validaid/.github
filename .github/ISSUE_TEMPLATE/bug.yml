@@ -1,0 +1,35 @@
+name: Bug
+description: Something that worked, or should work, and does not.
+labels: ["🐛 bug"]
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: QA, production, or local. Include the org, fund or event id when it matters.
+      placeholder: QA, organisation 49
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual
+    validations:
+      required: true
+  - type: input
+    id: sentry
+    attributes:
+      label: Sentry
+      description: Link to the event, if one was reported.

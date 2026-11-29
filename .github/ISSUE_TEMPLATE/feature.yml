@@ -1,0 +1,38 @@
+name: Feature
+description: A product change. Same sections as the specs already on Development Tasks.
+labels: ["✨ enhancement"]
+body:
+  - type: input
+    id: with
+    attributes:
+      label: With
+      description: Who is working on this.
+      placeholder: Ivan
+  - type: textarea
+    id: related
+    attributes:
+      label: Related
+      description: Issues, ADRs and docs. Name the repo when the link is not in this one (validaid/validaid_server#321).
+  - type: textarea
+    id: want
+    attributes:
+      label: What we want
+      description: The behaviour, and who it is for.
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where it lives
+      description: Which service, and which part of it. Say if a route has to exist in /api/v1 before anything else calls it.
+  - type: textarea
+    id: out
+    attributes:
+      label: Out of scope
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: What a reviewer can check.
+    validations:
+      required: true
