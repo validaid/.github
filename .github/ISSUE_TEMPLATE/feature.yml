@@ -7,12 +7,12 @@ body:
     attributes:
       label: With
       description: Who is working on this.
-      placeholder: Ivan
+      placeholder: Your name
   - type: textarea
     id: related
     attributes:
       label: Related
-      description: Issues, ADRs and docs. Name the repo when the link is not in this one (validaid/validaid_server#321).
+      description: Issues, ADRs and docs. Name the repo when the link is not in this one (validaid/validaid_server#123).
   - type: textarea
     id: want
     attributes:
